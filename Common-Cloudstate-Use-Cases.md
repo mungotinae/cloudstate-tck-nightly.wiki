@@ -1,0 +1,8 @@
+- Shopping Cart
+  - https://github.com/cloudstateio/samples-js-shoppingcart
+  - https://github.com/cloudstateio/samples-ui-shoppingcart
+- Chat
+  - https://github.com/cloudstateio/samples-js-chat
+  - https://github.com/cloudstateio/samples-ui-chat
+- Fraud Detection
+  - https://github.com/jamesward/cloudstate-sample-fraud
